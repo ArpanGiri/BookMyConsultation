@@ -1,0 +1,33 @@
+a {
+  text-decoration: none;
+}
+
+/* Purple header used by every modal card (Authentication, Book an Appointment, ...) */
+.modal-card-header {
+  background-color: purple;
+  height: 70px;
+  padding: 11px !important;
+  color: white;
+  box-sizing: border-box;
+}
+
+.modal-card-header .MuiCardHeader-title {
+  color: white;
+}
+
+/* Paper used for list items (doctors, appointments) */
+.list-paper {
+  text-align: left;
+  margin: 15px;
+  padding: 20px;
+  cursor: pointer;
+}
+
+/* Red validation / error text under form fields */
+.error-text {
+  color: red !important;
+}
+
+.form-field {
+  margin-bottom: 15px !important;
+}

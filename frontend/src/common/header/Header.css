@@ -1,0 +1,61 @@
+/* Common application header */
+.header {
+  background-color: purple;
+  height: 70px;
+  padding: 11px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.header-logo {
+  background-color: #ff7f7f;
+  height: 35px;
+  float: left;
+}
+
+.header-title {
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-left: 15px;
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+}
+
+.header-button {
+  float: right;
+}
+
+/* Authentication modal */
+.auth-card {
+  width: 300px;
+}
+
+.auth-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.auth-form .MuiFormControl-root {
+  width: 75%;
+  margin-bottom: 15px;
+}
+
+.auth-success {
+  margin-bottom: 15px !important;
+  color: green;
+}
